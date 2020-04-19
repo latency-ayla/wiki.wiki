@@ -6,9 +6,8 @@ All project activities should be modelled as issues. The issues are labelled wit
 The following groups of labels have been defined for the Latency project:
 
 1. Issue Nature:
-       * Feature: Generate code to add new functionality or enhance existing one. Write unit test cases.
-
-       * Bug: Coding bug fixes triggered as a result of a test fail or a missing test case
+   * Feature: Generate code to add new functionality or enhance existing one. Write unit test cases.
+   * Bug: Coding bug fixes triggered as a result of a test fail or a missing test case
 
        * Enhancement: Redesign or code factorization aimed at improving code quality
 
