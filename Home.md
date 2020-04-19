@@ -3,9 +3,8 @@
 Latency is a multiplatform software development project based on a serverless architecture. It consists of two frontend applications and a number of backend services and microservices deployed on the cloud.
 
 ## Resources
-* [Introduction](intro)
+* [Introduction](introduction)
 * [Functionality](functionality)
-* [Development Plan](dev-plan)
 * [Architecture](architecture)
 * [App drop-box](https://gitlab.com/ayla-projects-latency/drop-box/wikis/home)
 * [App pick-up](https://gitlab.com/ayla-projects-latency/pick-up/wikis/home)
