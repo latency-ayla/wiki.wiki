@@ -5,7 +5,7 @@
 
   Latency's workflow is described by the image below:
 
-  ![CI-CD](/uploads/285f5fc7424edad92854d15d43577216/CI-CD.jpg)
+  ![CI-CD](https://github.com/latency-ayla/wiki/blob/master/images/CI-CD.jpg)
 
   It is characterized by the following key ideas:
 
