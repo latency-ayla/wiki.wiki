@@ -6,20 +6,20 @@ All project activities should be modelled as issues. The issues are labelled wit
 The following groups of labels have been defined for the Latency project:
 
 1. Issue Nature:
-   * Feature: Generate code to add new functionality or enhance existing one. Write unit test cases.
-   * Bug: Coding bug fixes triggered as a result of a test fail or a missing test case
-   * Enhancement: Redesign or code factorization aimed at improving code quality
-   * Design: Design of application functionality or project proceduresç
-   * Documentation: Document code, process, technology or any other aspect of the project
-   * Research: Study and gain understanding of applied technology concepts
-   * Training Prep: Prepare training material and perform training sessions to share knowledge with the team
-   * Testing: Write code related to unit and E2E testing activity or run those tests
+   * feature: Generate code to add new functionality. Write unit test cases
+   * bug: Coding bug fixes triggered as a result of a test fail or a missing test case
+   * enhancement: Redesign or code factorization aimed at improving code quality. Write unit test cases
+   * design: Design of application functionality or project procedures
+   * documentation: Document code, process, technology or any other aspect of the project
+   * research: Study and gain understanding of applied technology concepts
+   * training Prep: Prepare training material and perform training sessions to share knowledge with the team
+   * testing: Write code related to E2E testing activity or run those tests
 
 2. Issue priority:
-   * Critical: Urgent action required on the issue at hand
-   * High: High priority action is required
-   * Medium: Medium priority action is required
-   * Low: Low priority action is required
+   * critical: Urgent action required on the issue at hand
+   * high: High priority action is required
+   * medium: Medium priority action is required
+   * low: Low priority action is required
 
 3. Issue completion state:
    * To Do: Issue planned to be carried out in the future
