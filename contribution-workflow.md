@@ -17,10 +17,14 @@ The following groups of labels have been defined for the Latency project:
 
 2. Issue priority:
    * Critical: Urgent action required on the issue at hand
+   * High: High priority action is required
+   * Medium: Medium priority action is required
+   * Low: Low priority action is required
 
 3. Issue completion state:
    * To Do: Issue planned to be carried out in the future
    * Doing: Issue that is being looked after.
+   * Done: Issue that has been resolved.
 
 All issues are managed through the **Issue Tracker**. Team members have access to the whole set of issues of the group (Ayla-project), alternatively they can focus on the issues belonging to each project separately.
 GitLab offers another tool **Issue Board** that allows team members to review the state of the issues at any moment in time. The project defines 4 boards, namely, critical, to do, doing and closed.
