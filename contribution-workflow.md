@@ -8,24 +8,19 @@ The following groups of labels have been defined for the Latency project:
 1. Issue Nature:
    * Feature: Generate code to add new functionality or enhance existing one. Write unit test cases.
    * Bug: Coding bug fixes triggered as a result of a test fail or a missing test case
-
-       * Enhancement: Redesign or code factorization aimed at improving code quality
-
-       * Design: Design of application functionality or project procedures
-
-       * Documentation: Document code, process, technology or any other aspect of the project
-
-       * Research: Study and gain understanding of applied technology concepts
-
-       * Training Prep: Prepare training material and perform training sessions to share knowledge with the team
-
-       * Testing: Write code related to unit and E2E testing activity or run those tests
+   * Enhancement: Redesign or code factorization aimed at improving code quality
+   * Design: Design of application functionality or project proceduresç
+   * Documentation: Document code, process, technology or any other aspect of the project
+   * Research: Study and gain understanding of applied technology concepts
+   * Training Prep: Prepare training material and perform training sessions to share knowledge with the team
+   * Testing: Write code related to unit and E2E testing activity or run those tests
 
 2. Issue priority:
-       - Critical: Urgent action required on the issue at hand
+   * Critical: Urgent action required on the issue at hand
+
 3. Issue completion state:
-       - To Do: Issue planned to be carried out in the future
-       - Doing: Issue that is being looked after.
+   * To Do: Issue planned to be carried out in the future
+   * Doing: Issue that is being looked after.
 
 All issues are managed through the **Issue Tracker**. Team members have access to the whole set of issues of the group (Ayla-project), alternatively they can focus on the issues belonging to each project separately.
 GitLab offers another tool **Issue Board** that allows team members to review the state of the issues at any moment in time. The project defines 4 boards, namely, critical, to do, doing and closed.
