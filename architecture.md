@@ -14,7 +14,7 @@ Latency is better described as a system than a single application. Its main feat
   * Serverless.
   * Cloud based. It is implementable with cloud based services.
 
-## Architecture Sections
+## Architecture Sections (To be revised ...)
 
   The architecture description has been divided into three sections:
 
