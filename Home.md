@@ -6,7 +6,7 @@ Latency is a multiplatform software development project based on a serverless ar
 * [Introduction](introduction)
 * [Functionality](functionality)
 * [Architecture](architecture)
-* [WorkFlow](gitlab-flow)
+* [WorkFlow](github-flow)
 * [App drop-box](https://gitlab.com/ayla-projects-latency/drop-box/wikis/home)
 * [App pick-up](https://gitlab.com/ayla-projects-latency/pick-up/wikis/home)
 * [Event Driven Architecture (eda)](https://gitlab.com/ayla-projects-latency/eda/wikis/home)
