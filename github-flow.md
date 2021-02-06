@@ -1,4 +1,4 @@
-# GitLab workflow
+# GitHub workflow
 Latency project's activity follows the workflow presented by GitHub and based on the principles of feature branches and issue tracking. The flow is documented in [GitLab WorkFlow](https://guides.github.com/introduction/flow/).
 
 ## Labels
